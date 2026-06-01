@@ -1,0 +1,19 @@
+{
+  "name": "llm-cost-router-lab",
+  "version": "1.0.0",
+  "description": "A local lab for exploring cost-aware routing across multiple LLM providers.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "supertest": "^7.0.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
